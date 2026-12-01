@@ -26,7 +26,7 @@ but setting an alarm doesn't need a data centre. neither does "open Safari", "no
 
 so we built Axor. the everyday commands run on your own machine. the internet is only used when a question really needs it.
 
-built as our Capstone Project at VIT-AP University (CSBS).
+built by four of us.
 
 ---
 
@@ -136,7 +136,7 @@ things to say:
 ```
 set an alarm for 7:30 pm
 remind me to submit the report in 10 minutes
-take a note finish capstone report
+take a note finish the report
 schedule a meeting with rahul tomorrow at 5 pm
 solve x^2 - 5x + 6 = 0
 open youtube
@@ -169,13 +169,11 @@ full feature tables and setup notes: [docs/DETAILS.md](docs/DETAILS.md) and [SET
 
 ## team
 
-| name | reg. no. |
-|---|---|
-| Jidiga Charan Reddy | 23BCB7120 |
-| Lingampally Sampath | 23BCB7136 |
-| A. Sai Jayanth | 23BCB7169 |
-| Nazeer Shaik | 23BCB7230 |
+- Jidiga Charan Reddy
+- Lingampally Sampath
+- A. Sai Jayanth
+- Nazeer Shaik
 
-guide: Dr. Balaraju Ramesh, School of Computer Science and Engineering, VIT-AP University.
+guided by Dr. Balaraju Ramesh.
 
 if you like it, star the repo :)
